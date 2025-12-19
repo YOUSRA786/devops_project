@@ -234,6 +234,7 @@ public class PomodoroTimer {
     }
 
     private JButton createGradientButton(String text) {
+	//buttons
         JButton button = new JButton(text);
         button.setFocusPainted(false);
         button.setFont(new Font("Poppins", Font.BOLD, 16));
