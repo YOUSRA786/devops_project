@@ -270,6 +270,7 @@ public class PomodoroTimer {
     }
 
     private void pauseTimer() {
+	//for stopping or pausing the timer
         if (isRunning) {
             timer.cancel();
             isRunning = false;
