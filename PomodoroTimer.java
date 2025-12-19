@@ -253,6 +253,7 @@ public class PomodoroTimer {
     }
 
     private void startTimer() {
+	//This code is for starting timer
         if (!isRunning) {
             isRunning = true;
             circularTimer.startGlow();
