@@ -2,6 +2,7 @@ import javax.swing.*;
 import java.awt.*;
 
 public class CircularTimer extends JPanel {
+	//Circular Timer
     private int totalTime;
     private int remainingTime;
     private boolean glowing = false;
