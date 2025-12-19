@@ -68,6 +68,7 @@ public class PomodoroTimer {
 }
 
     private void setupUI(JFrame frame) {
+	//ui setup
         Color background = new Color(20, 20, 30);
 
         frame.getContentPane().setBackground(background);
