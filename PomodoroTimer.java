@@ -279,6 +279,7 @@ public class PomodoroTimer {
     }
 
     private void resetTimer() {
+	//for resetting the timer
         if (timer != null) timer.cancel();
         isRunning = false;
         timeLeft = isWorkSession ? WORK_TIME : (sessionCount % 4 == 0 ? LONG_BREAK : SHORT_BREAK);
