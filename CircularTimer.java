@@ -41,6 +41,7 @@ public class CircularTimer extends JPanel {
     }
 
     public void stopGlow() {
+	//glowing effect
         glowing = false;
         if (glowTimer != null) glowTimer.stop();
         repaint();
