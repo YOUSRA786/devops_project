@@ -191,6 +191,7 @@ public class PomodoroTimer {
     }
 
     private void showStatisticsWindow() {
+	//statistics window to track user's log
         JFrame statsFrame = new JFrame("📊 Pomodoro Statistics");
         statsFrame.setSize(400, 300);
         statsFrame.setLocationRelativeTo(null);
