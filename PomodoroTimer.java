@@ -312,6 +312,7 @@ public class PomodoroTimer {
     }
 
     private void addTask() {
+	//adding task
         String taskName = taskInput.getText().trim();
         String description = descriptionInput.getText().trim();
         String priority = (String) priorityComboBox.getSelectedItem();
