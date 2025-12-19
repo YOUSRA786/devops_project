@@ -288,6 +288,7 @@ public class PomodoroTimer {
     }
 
     private void updateTimer() {
+	//updating the timer
         if (timeLeft > 0) {
             timeLeft--;
             circularTimer.updateTime(timeLeft);
