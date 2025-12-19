@@ -383,6 +383,7 @@ public class PomodoroTimer {
     }
 
     class AnimatedGradientPanel extends JPanel {
+	//added gradient panel
         private float hue = 0f;
 
         public AnimatedGradientPanel() {
