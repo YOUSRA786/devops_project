@@ -21,6 +21,7 @@ public class CircularTimer extends JPanel {
     }
 
     public void updateTime(int timeLeft) {
+	//timer updation
         this.remainingTime = timeLeft;
         repaint();
     }
