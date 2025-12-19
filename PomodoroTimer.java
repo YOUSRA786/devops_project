@@ -342,6 +342,7 @@ public class PomodoroTimer {
     }
 
     private void editTask() {
+	//task editing
         String taskName = JOptionPane.showInputDialog(null, "Enter the task name to edit:");
         if (taskName == null || taskName.trim().isEmpty()) return;
 
@@ -369,6 +370,7 @@ public class PomodoroTimer {
     }
 
     private void deleteTask() {
+ 	//task deletion
         String taskName = JOptionPane.showInputDialog(null, "Enter the task name to delete:");
         if (taskName == null || taskName.trim().isEmpty()) return;
 
