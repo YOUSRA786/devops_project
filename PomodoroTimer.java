@@ -47,6 +47,7 @@ public class PomodoroTimer {
     }
 
     private void loadQuotes() {
+	//quotes handling
         try {
             quotes = Files.readAllLines(Paths.get("assets/quotes.txt"));
         } catch (IOException e) {
