@@ -4,6 +4,7 @@ import java.util.Collections;
 import java.util.Comparator;
 
 public class TaskManager {
+	//task management
     private ArrayList<Task> tasks = new ArrayList<>();
     private static final String FILE_PATH = System.getProperty("user.home") + File.separator + "tasks.dat";
 
